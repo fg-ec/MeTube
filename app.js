@@ -5,13 +5,13 @@ import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChang
 import { getFirestore, doc, getDoc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "YOUR_FIREBASE_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  appId: "YOUR_FIREBASE_APP_ID"
+  apiKey: "AIzaSyA0WKWFz0ckSXuls1Qq84goictubQQwS-A",
+  authDomain: "mytube-63e01.firebaseapp.com",
+  projectId: "mytube-63e01",
+  appId: "1:720270521146:web:4c80e06dff1dda4dccd603"
 };
-const YOUTUBE_API_KEY = "YOUR_YOUTUBE_DATA_API_KEY";
-const GOOGLE_OAUTH_CLIENT_ID = "YOUR_GOOGLE_OAUTH_WEB_CLIENT_ID";
+const YOUTUBE_API_KEY = "AIzaSyDXmweKVpx9ED9vXJ0hsbIbaoMy258s7Nw";
+const GOOGLE_OAUTH_CLIENT_ID = "765460583454-bae3uj3h9t1r6s6ub7atu4g4psn8pd9h.apps.googleusercontent.com";
 const firebaseReady = !Object.values(firebaseConfig).some(v => String(v).startsWith("YOUR_"));
 
 let auth=null, db=null, user=null, videos={saved:[],history:[],subscriptions:[]};
